@@ -22,11 +22,11 @@ The By-Laws furthermore prescribe an arrangement by which the Planning and Budge
 
 > Starting at the beginning of and throughout the academic year, the Vice President for Financial Affairs shall consult and advise the P & B committee on matters being considered in preparation of the University budget, including but not limited to income, expenses, fund raising and development projects and other matters as deemed appropriate by the P & B committee. Between meetings in which the Vice President for Financial Affairs consults with the committee, the chair of the P & B Committee shall be consulted and informed of pertinent developments by the Vice President for Financial Affairs. P & B shall report to the Vice President for Financial Affairs and where appropriate, the President, on all matters pertaining to policy positions of the Senate. The Committee shall review and recommend its view regarding long range goals and planning by the University. Matters affecting salaries and compensation and other confidential matters shall not be subject to consideration and review. All other matters shall be reported to the Senate and full faculty on a regular basis.
 
-To carry out this mission, the Planning and Budget Committee shall receive the following on the specified timelines:
+To carry out its functions, the Planning and Budget Committee shall receive the following on the specified timelines:
 
-  1. A current organization chart (annually on August 1)
-  2. The university's calendar for budget development (annually on September 1)
-  2. A proposed budget (annually on April 15) <ask KH for a date>
-  3. A final University budget (annually on June 15)
-  4. The strategic plan for the University (annually on June 15)
+1. a current organization chart (annually on August 1);
+2. the university's calendar for budget development (annually on September 1);
+3. a proposed budget (annually on April 15); 
+4. a final University budget (annually on June 15);
+5. the strategic plan for the University (annually on June 15).
 
