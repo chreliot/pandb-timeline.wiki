@@ -26,7 +26,8 @@ To carry out its functions, the Planning and Budget Committee shall receive the 
 
 1. a current organization chart (annually on August 1);
 2. the university's calendar for budget development (annually on September 1);
-3. a proposed budget (annually on April 15); 
-4. a final University budget (annually on June 15);
-5. the strategic plan for the University (annually on June 15).
+3. a list of which stakeholders are engaged in each process of budget development (annually on September 1);
+4. a proposed budget (annually on April 15); 
+5. a final University budget (annually on June 15);
+6. the strategic plan for the University (annually on June 15).
 
